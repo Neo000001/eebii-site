@@ -4,11 +4,6 @@
   "downSinceMs": null,
   "checks": [
     {
-      "ts": 1796645028222,
-      "ok": true,
-      "latency": 824
-    },
-    {
       "ts": 1796694577418,
       "ok": true,
       "latency": 729
@@ -152,6 +147,11 @@
       "ts": 1797684210913,
       "ok": true,
       "latency": 817
+    },
+    {
+      "ts": 1797700649689,
+      "ok": true,
+      "latency": 874
     }
   ],
   "incidents": []
