@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — eebii Auth</title>
+  <link rel="icon" href="../auth-icon.png" type="image/png">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+  <div class="max-w-3xl mx-auto px-5 py-12">
+    <a href="index.html" class="text-sm font-bold text-blue-600 hover:underline">← Back to eebii Auth</a>
+    <h1 class="text-3xl font-extrabold text-slate-900 mt-4 mb-2">Privacy Policy — eebii Auth</h1>
+    <p class="text-sm text-slate-500 mb-8">Last updated: December 23, 2026</p>
+
+    <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 space-y-6 text-sm leading-relaxed">
+      <section>
+        <h2 class="text-lg font-bold text-slate-900 mb-2">1. Zero-Knowledge Architecture</h2>
+        <p>eebii Auth is built with privacy first. Personal 2FA secret keys are stored locally on your device using hardware-backed secure storage (Android Keystore / iOS Keychain) and never leave your device unless you explicitly enable Encrypted Cloud Backup or Team Sharing.</p>
+      </section>
+
+      <section>
+        <h2 class="text-lg font-bold text-slate-900 mb-2">2. Data We Collect</h2>
+        <ul class="list-disc pl-5 space-y-1">
+          <li><strong>Offline Mode:</strong> No account or personal data is collected or transmitted.</li>
+          <li><strong>Cloud Account (Optional):</strong> If you sign in with Email or Google, we store your email address and user ID via Google Firebase Authentication to enable Cloud Backup and Team Invitations.</li>
+          <li><strong>Encrypted Cloud Backup:</strong> Your 2FA vault is encrypted on your device using AES-256-GCM with your personal passphrase before upload. We cannot decrypt or read your secrets.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-lg font-bold text-slate-900 mb-2">3. Camera & Biometric Permissions</h2>
+        <ul class="list-disc pl-5 space-y-1">
+          <li><strong>Camera:</strong> Used solely on-device to scan 2FA QR codes (`otpauth://`). No images or video are stored or uploaded.</li>
+          <li><strong>Biometrics:</strong> Handled locally by your device operating system to unlock your vault and protected recovery codes.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-lg font-bold text-slate-900 mb-2">4. Data Deletion & Contact</h2>
+        <p>You can delete your local accounts anytime inside the app. To request deletion of your Firebase Cloud account and encrypted backups, email us at <a href="mailto:contact@eebii.com" class="text-blue-600 font-semibold">contact@eebii.com</a>.</p>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
