@@ -34,7 +34,7 @@
     body { font-family: 'Plus Jakarta Sans', sans-serif; background: #f8fafc; color: #0f172a; }
     .font-display { font-family: 'Outfit', sans-serif; }
     .glass-nav {
-      background: rgba(255, 255, 255, 0.9);
+      background: rgba(255, 255, 255, 0.92);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid #e2e8f0;
@@ -70,7 +70,7 @@
       </a>
 
       <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-600">
-        <a href="#features" class="hover:text-blue-600 transition">Features</a>
+        <a href="#highlights" class="hover:text-blue-600 transition">Features</a>
         <a href="#security" class="hover:text-blue-600 transition">Security</a>
         <a href="#pricing" class="hover:text-blue-600 transition">Pricing</a>
         <a href="privacy.html" class="hover:text-blue-600 transition">Privacy</a>
@@ -83,8 +83,8 @@
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="relative overflow-hidden pt-14 pb-20 sm:pt-20 sm:pb-24">
+  <!-- Zoho OneAuth-Inspired Centered Hero + Real App Preview -->
+  <section class="relative overflow-hidden pt-14 pb-16 sm:pt-20 sm:pb-24">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-center">
       <div class="lg:col-span-7">
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-bold mb-5">
@@ -92,11 +92,11 @@
           Zero-Knowledge AES-256-GCM • Offline First
         </div>
         <h1 class="font-display text-4xl sm:text-5xl font-black tracking-tight text-slate-900 leading-[1.12] mb-5">
-          Secure 2FA for You.<br>
-          <span class="gradient-text">Built for Your Team.</span>
+          One Authenticator.<br>
+          <span class="gradient-text">Built for Teams &amp; Privacy.</span>
         </h1>
         <p class="text-base sm:text-lg text-slate-600 leading-relaxed mb-8 max-w-xl">
-          Stop sharing OTPs over WhatsApp or Slack. <strong>eebii Auth</strong> gives individuals a fast, offline authenticator and lets teams share 2FA access with role-based locks, expiring access, and audit logs.
+          Protect your personal logins and business tools like GitHub, eebii Invoice, and AWS. Generate offline 2FA codes, store biometric-locked recovery codes, and share OTP-only access with your team.
         </p>
 
         <div class="flex flex-wrap gap-3">
@@ -105,20 +105,20 @@
             <span>Download for Android</span>
             <span class="text-xs bg-white/15 px-2 py-0.5 rounded-md">Google Play</span>
           </a>
-          <a href="#pricing"
+          <a href="#highlights"
              class="inline-flex items-center justify-center bg-white hover:bg-slate-50 text-slate-800 font-bold px-6 py-3.5 rounded-xl border border-slate-200 transition">
-            View Plans
+            Explore Features
           </a>
         </div>
 
         <div class="mt-8 flex flex-wrap items-center gap-6 text-xs font-semibold text-slate-500">
           <span>✓ RFC 6238 Standard TOTP</span>
           <span>✓ No Ads, No Tracking</span>
-          <span>✓ Hardware Keystore</span>
+          <span>✓ Screenshot Protection</span>
         </div>
       </div>
 
-      <!-- Phone UI Preview Card -->
+      <!-- Phone UI Preview (GitHub, eebii Invoice, AWS Cloud) -->
       <div class="lg:col-span-5 flex justify-center">
         <div class="w-full max-w-[330px] bg-slate-950 rounded-[36px] p-4 shadow-2xl border-4 border-slate-800">
           <div class="bg-slate-50 rounded-[26px] p-4 text-slate-900">
@@ -133,10 +133,10 @@
             <div class="space-y-2.5">
               <div class="bg-white border border-slate-200 rounded-2xl p-3 flex items-center justify-between">
                 <div class="flex items-center gap-3">
-                  <div class="w-9 h-9 rounded-full bg-blue-600 text-white font-extrabold flex items-center justify-center text-sm">E</div>
+                  <div class="w-9 h-9 rounded-full bg-slate-900 text-white font-extrabold flex items-center justify-center text-sm">G</div>
                   <div>
-                    <div class="text-sm font-bold">Cloud Workspace</div>
-                    <div class="text-[11px] text-slate-500">alex@example.com</div>
+                    <div class="text-sm font-bold">GitHub</div>
+                    <div class="text-[11px] text-slate-500">dev@example.com</div>
                   </div>
                 </div>
                 <span class="text-slate-400 font-bold">›</span>
@@ -145,8 +145,8 @@
               <div class="bg-white border-2 border-blue-600 rounded-2xl p-3.5 shadow-sm">
                 <div class="flex items-center justify-between mb-1.5">
                   <div class="flex items-center gap-2">
-                    <span class="text-xs font-bold text-slate-800">AWS Production</span>
-                    <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-blue-50 text-blue-700">DevOps</span>
+                    <span class="text-xs font-bold text-slate-800">eebii Invoice</span>
+                    <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-blue-50 text-blue-700">Finance</span>
                   </div>
                   <span class="text-xs font-bold text-blue-600">24s</span>
                 </div>
@@ -158,10 +158,10 @@
 
               <div class="bg-white border border-slate-200 rounded-2xl p-3 flex items-center justify-between">
                 <div class="flex items-center gap-3">
-                  <div class="w-9 h-9 rounded-full bg-emerald-600 text-white font-extrabold flex items-center justify-center text-sm">G</div>
+                  <div class="w-9 h-9 rounded-full bg-emerald-600 text-white font-extrabold flex items-center justify-center text-sm">A</div>
                   <div>
-                    <div class="text-sm font-bold">GitHub</div>
-                    <div class="text-[11px] text-slate-500">team@company.com</div>
+                    <div class="text-sm font-bold">AWS Cloud</div>
+                    <div class="text-[11px] text-slate-500">ops@example.com</div>
                   </div>
                 </div>
                 <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700">OTP Only</span>
@@ -173,51 +173,88 @@
     </div>
   </section>
 
-  <!-- Features Grid -->
-  <section id="features" class="py-16 bg-white border-y border-slate-200">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6">
-      <div class="text-center max-w-2xl mx-auto mb-12">
-        <h2 class="font-display text-3xl font-extrabold text-slate-900 mb-3">Everything You Expect, Plus Team Control</h2>
-        <p class="text-slate-600 text-sm sm:text-base">Designed for developers, agencies, and businesses who want clean personal 2FA and safe team collaboration.</p>
-      </div>
+  <!-- Zoho-Style Alternating Feature Rows -->
+  <section id="highlights" class="py-16 bg-white border-y border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-16">
 
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <div class="feature-card rounded-2xl p-6">
-          <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center font-extrabold mb-4">01</div>
-          <h3 class="font-bold text-lg text-slate-900 mb-2">100% Offline TOTP</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">Standard RFC 6238 6-digit and 8-digit codes generated locally without internet. Tap any account to reveal and copy.</p>
+      <!-- Row 1: Offline TOTP + Privacy -->
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-blue-600">Clean &amp; Private</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2 mb-3">
+            Tap-to-Reveal OTPs, Zero Shoulder Surfing
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-4">
+            Your account list stays clean and private by default—showing only service names until you tap an account to reveal its live 6-digit code, 30-second countdown, and next-code preview.
+          </p>
+          <ul class="text-sm text-slate-600 space-y-2">
+            <li>✓ Works 100% offline with RFC 6238 TOTP</li>
+            <li>✓ Drag-and-drop Organize mode &amp; Pin to top</li>
+            <li>✓ Biometric-protected Recovery Codes vault</li>
+          </ul>
         </div>
-
-        <div class="feature-card rounded-2xl p-6">
-          <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center font-extrabold mb-4">02</div>
-          <h3 class="font-bold text-lg text-slate-900 mb-2">Role-Based Team Sharing</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">Invite teammates with OTP-Only access. Members can copy codes to sign in without viewing or exporting raw secret keys.</p>
-        </div>
-
-        <div class="feature-card rounded-2xl p-6">
-          <div class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center font-extrabold mb-4">03</div>
-          <h3 class="font-bold text-lg text-slate-900 mb-2">Zero-Knowledge Backups</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">Your vault is encrypted on-device using AES-256-GCM and PBKDF2-SHA256 before cloud sync. Only your passphrase unlocks it.</p>
-        </div>
-
-        <div class="feature-card rounded-2xl p-6">
-          <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center font-extrabold mb-4">04</div>
-          <h3 class="font-bold text-lg text-slate-900 mb-2">Temporary Access & Audit Logs</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">Grant 2-hour, 24-hour, or 7-day access to contractors and track who accessed which team code and when.</p>
-        </div>
-
-        <div class="feature-card rounded-2xl p-6">
-          <div class="w-10 h-10 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center font-extrabold mb-4">05</div>
-          <h3 class="font-bold text-lg text-slate-900 mb-2">Biometric & Screen Protection</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">Auto-locks in background with Fingerprint/Face ID and blocks screenshots and screen recording across the app.</p>
-        </div>
-
-        <div class="feature-card rounded-2xl p-6">
-          <div class="w-10 h-10 rounded-xl bg-cyan-50 text-cyan-600 flex items-center justify-center font-extrabold mb-4">06</div>
-          <h3 class="font-bold text-lg text-slate-900 mb-2">Encrypted Recovery Vault</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">Store platform one-time recovery codes safely behind an extra biometric prompt alongside your 2FA accounts.</p>
+        <div class="bg-slate-50 border border-slate-200 rounded-3xl p-6 space-y-3">
+          <div class="bg-white border border-slate-200 rounded-2xl p-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center">E</div>
+              <div>
+                <div class="font-bold text-sm">eebii Invoice</div>
+                <div class="text-xs text-slate-500">billing@example.com</div>
+              </div>
+            </div>
+            <span class="text-xs font-bold text-blue-600 bg-blue-50 px-2.5 py-1 rounded-full">Tap to Reveal</span>
+          </div>
+          <div class="bg-white border border-slate-200 rounded-2xl p-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-slate-900 text-white font-bold flex items-center justify-center">G</div>
+              <div>
+                <div class="font-bold text-sm">GitHub</div>
+                <div class="text-xs text-slate-500">dev@example.com</div>
+              </div>
+            </div>
+            <span class="text-xs font-bold text-amber-700 bg-amber-50 px-2.5 py-1 rounded-full">★ Pinned</span>
+          </div>
         </div>
       </div>
+
+      <!-- Row 2: Team Sharing & RBAC -->
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div class="order-2 md:order-1 bg-slate-50 border border-slate-200 rounded-3xl p-6 space-y-3">
+          <div class="flex items-center justify-between mb-1">
+            <span class="font-bold text-sm text-slate-900">DevOps Team</span>
+            <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-emerald-100 text-emerald-700">2 Shared Keys</span>
+          </div>
+          <div class="bg-white border border-slate-200 rounded-2xl p-3.5 flex items-center justify-between">
+            <div>
+              <div class="font-bold text-sm">alex@example.com</div>
+              <div class="text-xs text-slate-500">MEMBER • OTP Only • 2h Expiry</div>
+            </div>
+            <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-2 py-1 rounded-lg">Active</span>
+          </div>
+          <div class="bg-white border border-slate-200 rounded-2xl p-3.5 flex items-center justify-between">
+            <div>
+              <div class="font-bold text-sm">Audit Log</div>
+              <div class="text-xs text-slate-500">alex@example.com copied AWS Cloud OTP</div>
+            </div>
+            <span class="text-[11px] text-slate-400">Just now</span>
+          </div>
+        </div>
+        <div class="order-1 md:order-2">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-600">Built for Agencies &amp; Teams</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2 mb-3">
+            Share 2FA Access Without Exposing Secret Keys
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-4">
+            Invite teammates via email or share invites directly over WhatsApp. Members get OTP-only access—they can copy codes to sign in, while Admins retain full control, audit logs, and expiring temporary access.
+          </p>
+          <ul class="text-sm text-slate-600 space-y-2">
+            <li>✓ Role-Based Access: Admin vs OTP-Only Member</li>
+            <li>✓ Temporary 2h / 24h / 7d contractor access</li>
+            <li>✓ Real-time Audit Logs of OTP activity</li>
+          </ul>
+        </div>
+      </div>
+
     </div>
   </section>
 
@@ -226,10 +263,10 @@
     <div class="max-w-5xl mx-auto px-4 sm:px-6">
       <div class="bg-slate-900 text-white rounded-3xl p-8 sm:p-10 grid md:grid-cols-2 gap-8 items-center">
         <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Security First</span>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Zero-Knowledge Security</span>
           <h2 class="font-display text-2xl sm:text-3xl font-extrabold mt-2 mb-4">We Never See Your Secret Keys</h2>
           <p class="text-slate-300 text-sm leading-relaxed mb-4">
-            Personal 2FA secrets are stored inside Android Keystore / iOS Keychain. Cloud backups are encrypted client-side with AES-256-GCM before leaving your device.
+            Personal 2FA secrets are stored inside Android Keystore / iOS Keychain. Cloud backups are encrypted client-side with AES-256-GCM before leaving your device, and screenshots are blocked by default.
           </p>
           <a href="privacy.html" class="inline-block text-sm font-bold text-blue-400 hover:text-blue-300">
             Read our Privacy Policy →
@@ -239,7 +276,7 @@
           <div><span class="text-emerald-400">✓</span> Storage: Hardware Keystore / Keychain</div>
           <div><span class="text-emerald-400">✓</span> Cipher: AES-256-GCM (Authenticated)</div>
           <div><span class="text-emerald-400">✓</span> Key Derivation: PBKDF2-SHA256 (100k iter)</div>
-          <div><span class="text-emerald-400">✓</span> Screen Capture: Blocked (FLAG_SECURE)</div>
+          <div><span class="text-emerald-400">✓</span> Screen Capture: Blocked by default (Elevated Auth)</div>
           <div><span class="text-emerald-400">✓</span> TOTP Standard: RFC 6238 (Offline)</div>
         </div>
       </div>
@@ -260,7 +297,7 @@
           <div class="font-display text-3xl font-black mt-2 mb-4">Free</div>
           <ul class="text-sm text-slate-600 space-y-2.5 flex-1 mb-6">
             <li>✓ Unlimited Offline 2FA Accounts</li>
-            <li>✓ Biometric & Screenshot Lock</li>
+            <li>✓ Biometric &amp; Screenshot Lock</li>
             <li>✓ Manual Encrypted Backup Export</li>
             <li>✓ 1 Trial Team (2 members, 2 keys)</li>
           </ul>
@@ -277,9 +314,9 @@
           <ul class="text-sm text-slate-600 space-y-2.5 flex-1 mb-6">
             <li>✓ Everything in Personal</li>
             <li>✓ Zero-Knowledge Cloud Backup</li>
-            <li>✓ Unlimited Teams & Members</li>
+            <li>✓ Unlimited Teams &amp; Members</li>
             <li>✓ Unlimited Shared 2FA Keys</li>
-            <li>✓ Audit Logs & Expiring Access</li>
+            <li>✓ Audit Logs &amp; Expiring Access</li>
           </ul>
           <a href="https://play.google.com/store/apps/details?id=com.eebii.auth" target="_blank" rel="noopener"
              class="text-center font-bold text-sm py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white transition">
@@ -293,7 +330,7 @@
           <ul class="text-sm text-slate-600 space-y-2.5 flex-1 mb-6">
             <li>✓ Dedicated Private Cloud Hosting</li>
             <li>✓ Custom White-Label Branding</li>
-            <li>✓ Priority Onboarding & SLA</li>
+            <li>✓ Priority Onboarding &amp; SLA</li>
             <li>✓ Custom Security Audits</li>
           </ul>
           <a href="mailto:contact@eebii.com?subject=eebii%20Auth%20Enterprise%20Inquiry"
