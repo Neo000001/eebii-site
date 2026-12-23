@@ -200,50 +200,50 @@
     </div>
   </section>
 
-  <!-- Interactive Awareness & Live 2FA Simulator -->
-  <section id="interactive-2fa" class="py-16 sm:py-20 bg-slate-50 border-y border-slate-200 overflow-hidden">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-center">
+  <!-- Interactive Awareness & Live 2FA Simulator (Bold Deep-Blue Showcase) -->
+  <section id="interactive-2fa" class="py-20 sm:py-24 bg-gradient-to-br from-slate-950 via-indigo-950 to-blue-900 text-white overflow-hidden relative">
+    <div class="absolute top-0 right-0 w-96 h-96 bg-blue-500/20 rounded-full blur-[120px] pointer-events-none"></div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-center relative z-10">
       <div class="lg:col-span-6">
-        <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-blue-600 bg-blue-50 px-3 py-1 rounded-full border border-blue-200">
-          Interactive 2FA Guide
+        <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-blue-300 bg-white/10 px-3 py-1 rounded-full border border-white/15">
+          2FA Awareness &amp; Live Guide
         </span>
-        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3 mb-4 leading-tight">
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white mt-3 mb-4 leading-tight">
           Enable Secure 2FA for Your Social &amp; Online Accounts
         </h2>
-        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
-          Passwords alone get leaked, and SMS OTPs are vulnerable to SIM-swap attacks. Switch to <strong>Eebii Auth</strong> for hardware-backed 2FA codes that work 100% offline.
+        <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
+          Passwords alone get leaked, and SMS OTPs are vulnerable to SIM-swap attacks. Switch to <strong class="text-white">Eebii Auth</strong> for hardware-backed 2FA codes that work 100% offline.
         </p>
 
-        <div class="space-y-3 mb-6">
+        <div class="space-y-3.5 mb-7">
           <div class="flex items-start gap-3">
-            <div class="w-7 h-7 rounded-lg bg-blue-600 text-white text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">1</div>
-            <p class="text-sm text-slate-700"><strong>Choose Authenticator App:</strong> Turn on 2FA in your social or work account’s Security Settings.</p>
+            <div class="w-7 h-7 rounded-lg bg-blue-500 text-white text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">1</div>
+            <p class="text-sm text-slate-200"><strong class="text-white">Choose Authenticator App:</strong> Turn on 2FA in your social or work account’s Security Settings.</p>
           </div>
           <div class="flex items-start gap-3">
-            <div class="w-7 h-7 rounded-lg bg-blue-600 text-white text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">2</div>
-            <p class="text-sm text-slate-700"><strong>Scan QR in Eebii Auth:</strong> Your secret key is locked inside your device’s hardware keystore.</p>
+            <div class="w-7 h-7 rounded-lg bg-blue-500 text-white text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">2</div>
+            <p class="text-sm text-slate-200"><strong class="text-white">Scan QR in Eebii Auth:</strong> Your secret key is locked inside your device’s hardware keystore.</p>
           </div>
           <div class="flex items-start gap-3">
-            <div class="w-7 h-7 rounded-lg bg-emerald-600 text-white text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">3</div>
-            <p class="text-sm text-slate-700"><strong>Tap to Verify &amp; Save Recovery:</strong> Copy your 6-digit OTP and store backup codes behind biometrics.</p>
+            <div class="w-7 h-7 rounded-lg bg-emerald-500 text-white text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">3</div>
+            <p class="text-sm text-slate-200"><strong class="text-white">Tap to Verify &amp; Save Recovery:</strong> Copy your 6-digit OTP and store backup codes behind biometrics.</p>
           </div>
         </div>
 
-        <p class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-2.5">Click a platform to preview live protection:</p>
+        <p class="text-xs font-bold text-blue-200 uppercase tracking-wider mb-3">Click a platform to preview live protection:</p>
         <div class="flex flex-wrap gap-2" id="platform-pills">
-          <button type="button" onclick="selectDemoPlatform('Instagram', 'I', '#E1306C', 'creator@example.com', '849 210')" class="platform-pill px-3.5 py-1.5 rounded-full bg-blue-600 text-white text-xs font-bold shadow-sm transition">Instagram</button>
-          <button type="button" onclick="selectDemoPlatform('Google', 'G', '#2563EB', 'alex@example.com', '319 604')" class="platform-pill px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-slate-700 text-xs font-bold hover:border-blue-400 transition">Google</button>
-          <button type="button" onclick="selectDemoPlatform('GitHub', 'G', '#0F172A', 'dev@example.com', '704 185')" class="platform-pill px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-slate-700 text-xs font-bold hover:border-blue-400 transition">GitHub</button>
-          <button type="button" onclick="selectDemoPlatform('Eebii Invoice', 'E', '#0067B8', 'billing@example.com', '482 910')" class="platform-pill px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-slate-700 text-xs font-bold hover:border-blue-400 transition">Eebii Invoice</button>
-          <button type="button" onclick="selectDemoPlatform('AWS Cloud', 'A', '#059669', 'ops@example.com', '951 432')" class="platform-pill px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-slate-700 text-xs font-bold hover:border-blue-400 transition">AWS Cloud</button>
+          <button type="button" onclick="selectDemoPlatform('Instagram', 'I', '#E1306C', 'creator@example.com', '849 210')" class="platform-pill px-3.5 py-1.5 rounded-full bg-blue-500 text-white text-xs font-bold shadow-md transition">Instagram</button>
+          <button type="button" onclick="selectDemoPlatform('Google', 'G', '#2563EB', 'alex@example.com', '319 604')" class="platform-pill px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold hover:bg-white/20 transition">Google</button>
+          <button type="button" onclick="selectDemoPlatform('GitHub', 'G', '#0F172A', 'dev@example.com', '704 185')" class="platform-pill px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold hover:bg-white/20 transition">GitHub</button>
+          <button type="button" onclick="selectDemoPlatform('Eebii Invoice', 'E', '#0067B8', 'billing@example.com', '482 910')" class="platform-pill px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold hover:bg-white/20 transition">Eebii Invoice</button>
+          <button type="button" onclick="selectDemoPlatform('AWS Cloud', 'A', '#059669', 'ops@example.com', '951 432')" class="platform-pill px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold hover:bg-white/20 transition">AWS Cloud</button>
         </div>
       </div>
 
-      <!-- Interactive Phone Visual -->
+      <!-- Tilted Interactive Phone Visual -->
       <div class="lg:col-span-6 flex justify-center relative">
-        <div class="absolute -inset-4 bg-gradient-to-tr from-blue-500/15 via-emerald-400/15 to-purple-500/15 rounded-full blur-2xl pointer-events-none"></div>
-        <div class="relative w-full max-w-[330px] bg-slate-950 rounded-[38px] p-3.5 shadow-2xl border-4 border-slate-800">
-          <div class="bg-white rounded-[28px] p-5 text-slate-900">
+        <div class="relative w-full max-w-[330px] bg-slate-950 rounded-[40px] p-3.5 shadow-2xl border-4 border-white/15 transform lg:rotate-2 hover:rotate-0 transition-transform duration-300">
+          <div class="bg-white rounded-[30px] p-5 text-slate-900">
             <div class="flex items-center justify-between mb-5">
               <div class="flex items-center gap-2">
                 <img src="../auth-icon.png" alt="Eebii Auth" class="w-6 h-6 rounded-md">
@@ -448,9 +448,9 @@
       var buttons = document.querySelectorAll('.platform-pill');
       buttons.forEach(function (btn) {
         if (btn.textContent.trim() === name) {
-          btn.className = 'platform-pill px-3.5 py-1.5 rounded-full bg-blue-600 text-white text-xs font-bold shadow-sm transition';
+          btn.className = 'platform-pill px-3.5 py-1.5 rounded-full bg-blue-500 text-white text-xs font-bold shadow-md transition';
         } else {
-          btn.className = 'platform-pill px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-slate-700 text-xs font-bold hover:border-blue-400 transition';
+          btn.className = 'platform-pill px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold hover:bg-white/20 transition';
         }
       });
     }
