@@ -4,154 +4,154 @@
   "downSinceMs": null,
   "checks": [
     {
-      "ts": 1795690783533,
+      "ts": 1797491056080,
       "ok": true,
-      "latency": 787
+      "latency": 748
     },
     {
-      "ts": 1795723228813,
+      "ts": 1797516681864,
       "ok": true,
-      "latency": 662
+      "latency": 1027
     },
     {
-      "ts": 1795747408144,
+      "ts": 1797533951424,
       "ok": true,
-      "latency": 694
+      "latency": 716
     },
     {
-      "ts": 1795778741354,
+      "ts": 1797547244891,
       "ok": true,
-      "latency": 878
+      "latency": 775
     },
     {
-      "ts": 1795809984111,
+      "ts": 1797558316084,
       "ok": true,
-      "latency": 865
+      "latency": 688
     },
     {
-      "ts": 1795833459067,
+      "ts": 1797578159244,
       "ok": true,
-      "latency": 713
+      "latency": 665
     },
     {
-      "ts": 1795863051586,
+      "ts": 1797602170305,
       "ok": true,
-      "latency": 793
+      "latency": 689
     },
     {
-      "ts": 1795890700509,
+      "ts": 1797618759227,
       "ok": true,
-      "latency": 847
+      "latency": 944
     },
     {
-      "ts": 1795910085101,
+      "ts": 1797632525672,
       "ok": true,
-      "latency": 791
+      "latency": 638
     },
     {
-      "ts": 1795926163719,
+      "ts": 1797643554491,
       "ok": true,
-      "latency": 851
+      "latency": 731
     },
     {
-      "ts": 1795959366331,
+      "ts": 1797662266898,
       "ok": true,
-      "latency": 821
+      "latency": 656
     },
     {
-      "ts": 1795987585511,
+      "ts": 1797684210913,
       "ok": true,
-      "latency": 829
+      "latency": 817
     },
     {
-      "ts": 1796006990210,
+      "ts": 1797700649689,
       "ok": true,
-      "latency": 925
+      "latency": 874
     },
     {
-      "ts": 1796041538706,
+      "ts": 1797711514279,
       "ok": true,
-      "latency": 746
+      "latency": 773
     },
     {
-      "ts": 1796093336907,
-      "ok": true,
-      "latency": 813
-    },
-    {
-      "ts": 1796155143942,
-      "ok": true,
-      "latency": 754
-    },
-    {
-      "ts": 1796227098861,
-      "ok": true,
-      "latency": 866
-    },
-    {
-      "ts": 1796320253187,
-      "ok": true,
-      "latency": 896
-    },
-    {
-      "ts": 1796375967117,
-      "ok": true,
-      "latency": 868
-    },
-    {
-      "ts": 1796407684141,
-      "ok": true,
-      "latency": 859
-    },
-    {
-      "ts": 1796431972347,
-      "ok": true,
-      "latency": 884
-    },
-    {
-      "ts": 1796459481778,
-      "ok": true,
-      "latency": 910
-    },
-    {
-      "ts": 1796491590207,
+      "ts": 1797721808152,
       "ok": true,
       "latency": 873
     },
     {
-      "ts": 1796512940122,
+      "ts": 1797731535327,
       "ok": true,
-      "latency": 757
+      "latency": 693
     },
     {
-      "ts": 1796529807027,
+      "ts": 1797750639659,
       "ok": true,
-      "latency": 918
+      "latency": 856
     },
     {
-      "ts": 1796562881330,
+      "ts": 1797772478339,
       "ok": true,
-      "latency": 844
+      "latency": 771
     },
     {
-      "ts": 1796591875463,
+      "ts": 1797788816165,
       "ok": true,
-      "latency": 670
+      "latency": 914
     },
     {
-      "ts": 1796611126587,
+      "ts": 1797799603329,
       "ok": true,
-      "latency": 663
+      "latency": 909
     },
     {
-      "ts": 1796645028222,
+      "ts": 1797810913130,
       "ok": true,
-      "latency": 824
+      "latency": 875
     },
     {
-      "ts": 1796694577418,
+      "ts": 1797822009498,
       "ok": true,
-      "latency": 729
+      "latency": 936
+    },
+    {
+      "ts": 1797848069212,
+      "ok": true,
+      "latency": 708
+    },
+    {
+      "ts": 1797882558667,
+      "ok": true,
+      "latency": 867
+    },
+    {
+      "ts": 1797904455995,
+      "ok": true,
+      "latency": 708
+    },
+    {
+      "ts": 1797926699319,
+      "ok": true,
+      "latency": 772
+    },
+    {
+      "ts": 1797954433332,
+      "ok": true,
+      "latency": 656
+    },
+    {
+      "ts": 1797973458823,
+      "ok": true,
+      "latency": 815
+    },
+    {
+      "ts": 1797988470285,
+      "ok": true,
+      "latency": 1002
+    },
+    {
+      "ts": 1798010174727,
+      "ok": true,
+      "latency": 803
     }
   ],
   "incidents": []
