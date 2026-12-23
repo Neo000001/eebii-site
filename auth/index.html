@@ -63,6 +63,18 @@
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 24s linear infinite;
+    }
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
   </style>
 </head>
 <body class="antialiased selection:bg-blue-600 selection:text-white">
@@ -230,14 +242,41 @@
           </div>
         </div>
 
-        <p class="text-xs font-bold text-blue-200 uppercase tracking-wider mb-3">Works seamlessly with:</p>
-        <div class="flex flex-wrap gap-2">
-          <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold">Google</span>
-          <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold">Instagram</span>
-          <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold">GitHub</span>
-          <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold">Eebii Invoice</span>
-          <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold">AWS Cloud</span>
-          <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold">Microsoft</span>
+        <p class="text-xs font-bold text-blue-200 uppercase tracking-wider mb-3">
+          Supports 1,000+ TOTP Apps &amp; Websites:
+        </p>
+        <div class="overflow-hidden relative py-1" style="mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent); -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);">
+          <div class="marquee-track gap-2.5">
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">Google</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">Instagram</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">GitHub</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">Eebii Invoice</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">AWS</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">Microsoft</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">Facebook</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">X / Twitter</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">LinkedIn</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">Slack</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">Discord</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">Cloudflare</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">Shopify</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-xs font-bold whitespace-nowrap">+ Any 2FA Site</span>
+            <!-- Duplicate for seamless loop -->
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">Google</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">Instagram</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">GitHub</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">Eebii Invoice</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">AWS</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">Microsoft</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">Facebook</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">X / Twitter</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">LinkedIn</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">Slack</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">Discord</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">Cloudflare</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white text-xs font-bold whitespace-nowrap">Shopify</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-xs font-bold whitespace-nowrap">+ Any 2FA Site</span>
+          </div>
         </div>
       </div>
 
