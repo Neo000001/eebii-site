@@ -136,8 +136,8 @@
       <div class="hidden lg:flex flex-col gap-6 w-64">
         <div class="floating-pill rounded-2xl p-4 text-left">
           <div class="text-xs font-extrabold text-blue-600 uppercase tracking-wider mb-1">100% Offline</div>
-          <div class="font-bold text-sm text-slate-900">RFC 6238 Standard TOTP</div>
-          <div class="text-xs text-slate-500 mt-1">Generate 6 &amp; 8-digit OTPs anywhere without internet.</div>
+          <div class="font-bold text-sm text-slate-900">TOTP &amp; HOTP Standard</div>
+          <div class="text-xs text-slate-500 mt-1">RFC 6238 &amp; 4226 6/8-digit OTPs anywhere without internet.</div>
         </div>
         <div class="floating-pill rounded-2xl p-4 text-left">
           <div class="text-xs font-extrabold text-emerald-600 uppercase tracking-wider mb-1">Team RBAC</div>
@@ -243,7 +243,7 @@
         </div>
 
         <p class="text-xs font-bold text-blue-200 uppercase tracking-wider mb-3">
-          Supports 1,000+ TOTP Apps &amp; Websites:
+          Supports 1,000+ TOTP &amp; HOTP Apps &amp; Websites:
         </p>
         <div class="overflow-hidden relative py-1" style="mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent); -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);">
           <div class="marquee-track gap-2.5">
@@ -291,27 +291,44 @@
   </section>
 
   <!-- Teams Showcase Row (Real Teams Screenshot) -->
-  <section id="highlights" class="py-16 bg-white border-b border-slate-200">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-2 gap-12 items-center">
-      <div class="order-2 md:order-1 flex justify-center">
-        <div class="w-full max-w-[280px] bg-slate-950 rounded-[34px] p-2.5 shadow-xl border-4 border-slate-800">
+  <section id="highlights" class="py-16 sm:py-20 bg-white border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-12 gap-12 items-center">
+      <div class="md:col-span-5 flex justify-center">
+        <div class="w-full max-w-[290px] bg-slate-950 rounded-[36px] p-3 shadow-2xl border-4 border-slate-800">
           <img src="../auth-screen-teams.jpg" alt="Eebii Auth Teams Workspace Screenshot"
-               class="w-full h-auto rounded-[24px] object-cover">
+               class="w-full h-auto rounded-[26px] object-cover">
         </div>
       </div>
-      <div class="order-1 md:order-2">
-        <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-600">Built for Agencies &amp; Teams</span>
-        <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2 mb-3">
-          Share 2FA Access Without Exposing Secret Keys
+      <div class="md:col-span-7">
+        <span class="inline-block text-xs font-extrabold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
+          Team 2FA Workspaces
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3 mb-4 leading-tight">
+          Share OTPs with your team.<br>
+          <span class="text-blue-600">Never share your secret keys.</span>
         </h2>
-        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-4">
-          Invite teammates via email or share invites directly over WhatsApp. Members get OTP-only access—they can copy codes to sign in, while Admins retain full control, audit logs, and expiring temporary access.
+        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+          Stop texting login codes over WhatsApp or Slack. Create dedicated workspaces for Marketing, Finance, or DevOps so teammates get the 6-digit OTP they need—while you keep complete control.
         </p>
-        <ul class="text-sm text-slate-600 space-y-2">
-          <li>✓ Role-Based Access: Admin vs OTP-Only Member</li>
-          <li>✓ Temporary 2h / 24h / 7d contractor access</li>
-          <li>✓ Real-time Audit Logs of OTP activity</li>
-        </ul>
+
+        <div class="grid sm:grid-cols-2 gap-3.5">
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+            <div class="font-bold text-sm text-slate-900 mb-1">OTP-Only Member Lock</div>
+            <p class="text-xs text-slate-600 leading-relaxed">Members can view and copy live codes without ever seeing, exporting, or deleting secret keys.</p>
+          </div>
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+            <div class="font-bold text-sm text-slate-900 mb-1">Expiring Contractor Access</div>
+            <p class="text-xs text-slate-600 leading-relaxed">Grant 2-hour, 24-hour, or 7-day temporary access that revokes automatically.</p>
+          </div>
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+            <div class="font-bold text-sm text-slate-900 mb-1">1-Tap WhatsApp &amp; Email Invites</div>
+            <p class="text-xs text-slate-600 leading-relaxed">Send cloud team invitations and notify teammates instantly via WhatsApp or email.</p>
+          </div>
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+            <div class="font-bold text-sm text-slate-900 mb-1">Real-Time Audit Logs</div>
+            <p class="text-xs text-slate-600 leading-relaxed">Track every invite, shared key, and team OTP copy with clear timestamps.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -421,7 +438,7 @@
       <div class="md:col-span-8 space-y-4">
         <details class="bg-slate-900 border border-slate-800 rounded-2xl p-5" open>
           <summary class="font-bold text-sm cursor-pointer">Why should I use an authenticator app instead of SMS OTPs?</summary>
-          <p class="text-xs text-slate-300 mt-2.5 leading-relaxed">SMS OTPs can be intercepted via SIM-swap attacks or delayed without mobile network. Eebii Auth generates TOTP codes locally on your device—faster, offline, and hardware-protected.</p>
+          <p class="text-xs text-slate-300 mt-2.5 leading-relaxed">SMS OTPs can be intercepted via SIM-swap attacks or delayed without mobile network. Eebii Auth generates TOTP &amp; HOTP codes locally on your device—faster, offline, and hardware-protected.</p>
         </details>
         <details class="bg-slate-900 border border-slate-800 rounded-2xl p-5">
           <summary class="font-bold text-sm cursor-pointer">Can I use Eebii Auth offline without creating an account?</summary>
