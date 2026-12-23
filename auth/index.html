@@ -230,50 +230,22 @@
           </div>
         </div>
 
-        <p class="text-xs font-bold text-blue-200 uppercase tracking-wider mb-3">Click a platform to preview live protection:</p>
-        <div class="flex flex-wrap gap-2" id="platform-pills">
-          <button type="button" onclick="selectDemoPlatform('Instagram', 'I', '#E1306C', 'creator@example.com', '849 210')" class="platform-pill px-3.5 py-1.5 rounded-full bg-blue-500 text-white text-xs font-bold shadow-md transition">Instagram</button>
-          <button type="button" onclick="selectDemoPlatform('Google', 'G', '#2563EB', 'alex@example.com', '319 604')" class="platform-pill px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold hover:bg-white/20 transition">Google</button>
-          <button type="button" onclick="selectDemoPlatform('GitHub', 'G', '#0F172A', 'dev@example.com', '704 185')" class="platform-pill px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold hover:bg-white/20 transition">GitHub</button>
-          <button type="button" onclick="selectDemoPlatform('Eebii Invoice', 'E', '#0067B8', 'billing@example.com', '482 910')" class="platform-pill px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold hover:bg-white/20 transition">Eebii Invoice</button>
-          <button type="button" onclick="selectDemoPlatform('AWS Cloud', 'A', '#059669', 'ops@example.com', '951 432')" class="platform-pill px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold hover:bg-white/20 transition">AWS Cloud</button>
+        <p class="text-xs font-bold text-blue-200 uppercase tracking-wider mb-3">Works seamlessly with:</p>
+        <div class="flex flex-wrap gap-2">
+          <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold">Google</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold">Instagram</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold">GitHub</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold">Eebii Invoice</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold">AWS Cloud</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold">Microsoft</span>
         </div>
       </div>
 
-      <!-- Tilted Interactive Phone Visual -->
+      <!-- Real OTP Screen in Tilted Phone Frame -->
       <div class="lg:col-span-6 flex justify-center relative">
-        <div class="relative w-full max-w-[330px] bg-slate-950 rounded-[40px] p-3.5 shadow-2xl border-4 border-white/15 transform lg:rotate-2 hover:rotate-0 transition-transform duration-300">
-          <div class="bg-white rounded-[30px] p-5 text-slate-900">
-            <div class="flex items-center justify-between mb-5">
-              <div class="flex items-center gap-2">
-                <img src="../auth-icon.png" alt="Eebii Auth" class="w-6 h-6 rounded-md">
-                <span class="font-display font-extrabold text-sm">Eebii Auth</span>
-              </div>
-              <span class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">SIM-Swap Proof</span>
-            </div>
-
-            <div class="flex items-center gap-3 mb-5">
-              <div id="demo-avatar" class="w-11 h-11 rounded-full text-white font-extrabold flex items-center justify-center text-lg shadow-sm" style="background:#E1306C;">I</div>
-              <div class="min-w-0 flex-1">
-                <div id="demo-issuer" class="font-bold text-base text-slate-900 truncate">Instagram</div>
-                <div id="demo-account" class="text-xs text-slate-500 truncate">creator@example.com</div>
-              </div>
-              <span id="demo-timer" class="text-xs font-extrabold px-2.5 py-1 rounded-full bg-blue-50 text-blue-700">27s</span>
-            </div>
-
-            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center mb-4">
-              <div class="text-[11px] font-semibold text-slate-500 mb-1">One-time password code</div>
-              <div id="demo-code" class="font-display text-3xl font-black tracking-[0.18em] text-blue-700">849 210</div>
-              <div class="w-full h-1.5 bg-slate-200 rounded-full mt-3 overflow-hidden">
-                <div id="demo-progress" class="h-full bg-blue-600 rounded-full transition-all duration-500" style="width:90%;"></div>
-              </div>
-            </div>
-
-            <div class="grid grid-cols-2 gap-2 text-[11px] font-bold text-slate-600">
-              <div class="bg-slate-50 border border-slate-200 rounded-xl p-2.5 text-center">✓ Offline TOTP</div>
-              <div class="bg-slate-50 border border-slate-200 rounded-xl p-2.5 text-center">✓ Biometric Lock</div>
-            </div>
-          </div>
+        <div class="relative w-full max-w-[290px] bg-slate-950 rounded-[40px] p-3 shadow-2xl border-4 border-white/15 transform lg:rotate-2 hover:rotate-0 transition-transform duration-300">
+          <img src="../auth-screen-otp.jpg" alt="Eebii Auth Live 6-Digit OTP Screenshot"
+               class="w-full h-auto rounded-[30px] object-cover">
         </div>
       </div>
     </div>
@@ -435,38 +407,6 @@
       </div>
     </div>
   </footer>
-
-  <script>
-    function selectDemoPlatform(name, letter, color, account, code) {
-      document.getElementById('demo-issuer').textContent = name;
-      document.getElementById('demo-account').textContent = account;
-      document.getElementById('demo-code').textContent = code;
-      var av = document.getElementById('demo-avatar');
-      av.textContent = letter;
-      av.style.background = color;
-
-      var buttons = document.querySelectorAll('.platform-pill');
-      buttons.forEach(function (btn) {
-        if (btn.textContent.trim() === name) {
-          btn.className = 'platform-pill px-3.5 py-1.5 rounded-full bg-blue-500 text-white text-xs font-bold shadow-md transition';
-        } else {
-          btn.className = 'platform-pill px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold hover:bg-white/20 transition';
-        }
-      });
-    }
-
-    (function startLiveDemoTimer() {
-      setInterval(function () {
-        var sec = 30 - (Math.floor(Date.now() / 1000) % 30);
-        var timerEl = document.getElementById('demo-timer');
-        var barEl = document.getElementById('demo-progress');
-        if (timerEl && barEl) {
-          timerEl.textContent = sec + 's';
-          barEl.style.width = ((sec / 30) * 100) + '%';
-        }
-      }, 1000);
-    })();
-  </script>
 
 </body>
 </html>
