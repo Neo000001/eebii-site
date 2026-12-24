@@ -4,21 +4,6 @@
   "downSinceMs": null,
   "checks": [
     {
-      "ts": 1797516681864,
-      "ok": true,
-      "latency": 1027
-    },
-    {
-      "ts": 1797533951424,
-      "ok": true,
-      "latency": 716
-    },
-    {
-      "ts": 1797547244891,
-      "ok": true,
-      "latency": 775
-    },
-    {
       "ts": 1797558316084,
       "ok": true,
       "latency": 688
@@ -152,6 +137,21 @@
       "ts": 1798037731113,
       "ok": true,
       "latency": 810
+    },
+    {
+      "ts": 1798057190300,
+      "ok": true,
+      "latency": 805
+    },
+    {
+      "ts": 1798072188074,
+      "ok": true,
+      "latency": 866
+    },
+    {
+      "ts": 1798094078000,
+      "ok": true,
+      "latency": 952
     }
   ],
   "incidents": []
